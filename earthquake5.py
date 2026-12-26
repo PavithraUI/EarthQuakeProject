@@ -108,7 +108,7 @@ print("CSV file saved successfully!")
 connection_url = URL.create(
     drivername="mysql+pymysql",
     username="root",
-    password="Root@123456",
+    password="******",
     host="127.0.0.1",
     port=3306,
     database="earthquake_db"
